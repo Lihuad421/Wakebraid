@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.svg linguist-generated=true
+icon.svg linguist-generated=false
+index.html linguist-generated=true
+package-lock.json linguist-generated=true
