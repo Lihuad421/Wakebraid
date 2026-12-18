@@ -1,0 +1,30 @@
+{
+  "name": "wakebraid",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "A hydrofoil racing game where each lap lays down the next one’s wake.",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test *.test.ts",
+    "verify": "npm run check && npm test && npm run build",
+    "start": "node build.mjs --serve",
+    "test:browser": "node browser-smoke.mjs"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/exo-2": "5.3.1",
+    "@fontsource-variable/jetbrains-mono": "5.3.1",
+    "@types/three": "0.180.0",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1",
+    "typescript": "5.9.3"
+  }
+}
